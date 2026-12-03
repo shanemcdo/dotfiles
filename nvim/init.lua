@@ -13,3 +13,6 @@ vim.o.backupdir = vim.o.directory
 vim.o.viewdir = vim.o.directory
 -- theme
 require('tokyonight').load({ style = "night" })
+
+-- this stops memory leak and crashing: TODO: figure this out
+vim.treesitter.stop()
