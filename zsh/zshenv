@@ -70,3 +70,6 @@ export CSM_CH_PATH="$HOME/dropbox/csm_ch.txt"
 # cdfl - change directory from list
 # - $SCRIPT_DIR/cdfl
 export CDFL_LIST_PATH="$HOME/dropbox/cdfl.txt"
+
+# removes inability to compile. TODO: Remove when no longer needed
+export SDKROOT="/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk"
